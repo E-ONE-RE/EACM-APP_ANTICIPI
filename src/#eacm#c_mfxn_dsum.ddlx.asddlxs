@@ -1,0 +1,43 @@
+@Metadata.layer: #CORE
+annotate view /EACM/C_MFXN_DSUM with
+{
+  @EndUserText.label: 'Societa'
+  @UI.lineItem: [{ position: 10, importance: #MEDIUM }]
+  Bukrs;
+
+  @EndUserText.label: 'Agente'
+  @UI.lineItem: [{ position: 20, importance: #MEDIUM }]
+  Zcdaz;
+
+  @EndUserText.label: 'Competenza fino a'
+  @UI.lineItem: [{ position: 30, importance: #MEDIUM }]
+  Zamco;
+
+  @EndUserText.label: 'Org. vendite'
+  @UI.lineItem: [{ position: 40, importance: #HIGH }]
+  Vkorg;
+
+  @EndUserText.label: 'Canale'
+  @UI.lineItem: [{ position: 50, importance: #HIGH }]
+  Vtweg;
+
+  @EndUserText.label: 'Classe provvigionale'
+  @UI.lineItem: [{ position: 60, importance: #HIGH }]
+  Zclpr;
+
+  @EndUserText.label: 'Righe'
+  @UI.lineItem: [{ position: 70, importance: #MEDIUM }]
+  LineCount;
+
+  @EndUserText.label: 'Totale anticipato'
+  @UI.lineItem: [{ position: 80, importance: #HIGH }]
+  TotalAdvance;
+
+  @EndUserText.label: 'Totale recuperato'
+  @UI.lineItem: [{ position: 90, importance: #HIGH }]
+  TotalRecovered;
+
+  @EndUserText.label: 'Totale provvigione'
+  @UI.lineItem: [{ position: 100, importance: #MEDIUM }]
+  TotalCommission;
+}
