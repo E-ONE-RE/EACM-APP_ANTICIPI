@@ -8,9 +8,6 @@
 //      and z.zcdaz = c.Zcdaz
 //      and z.waerk = c.Waerk
 //      and z.zamco <= c.RecoveryPeriod
-//    inner join /eacm/zpr08 as t
-//      on  t.zclpr = z.zclpr
-//      and t.zant = 'X'
 //{
 //  key c.Bukrs as Bukrs,
 //  key c.Zcdaz as Zcdaz,
@@ -32,6 +29,10 @@
 //      z.ztpcd as Ztpcd,
 //      z.zstre as Zstre,
 //      z.zdtsf as Zdtsf,
+//      z.zcamd as Zcamd,
+//z.zdtmd as Zdtmd,
+//z.zormd as Zormd,
+//z.tcode as Tcode,
 //
 //      @Semantics.amount.currencyCode: 'Waerk'
 //      z.ziman as Ziman,
@@ -47,8 +48,6 @@
 //        else cast( ' ' as abap_boolean )
 //      end as HasOpenAmount
 //}
-//where z.zstre <> 'D'
-//  and z.ziman > z.zirec
 
 @EndUserText.label: 'MFXN - lettura diretta ZPRDP'
 @AccessControl.authorizationCheck: #NOT_REQUIRED
@@ -60,6 +59,8 @@ define root view entity /EACM/I_MFXN_ZPRDP
       and z.zcdaz = c.Zcdaz
       and z.waerk = c.Waerk
       and z.zamco <= c.RecoveryPeriod
+    inner join /eacm/zpr08 as r
+      on r.zclpr = z.zclpr
 {
   key c.Bukrs as Bukrs,
   key c.Zcdaz as Zcdaz,
@@ -81,6 +82,7 @@ define root view entity /EACM/I_MFXN_ZPRDP
       z.ztpcd as Ztpcd,
       z.zstre as Zstre,
       z.zdtsf as Zdtsf,
+      r.zcaan as Zcaan,
 
       @Semantics.amount.currencyCode: 'Waerk'
       z.ziman as Ziman,

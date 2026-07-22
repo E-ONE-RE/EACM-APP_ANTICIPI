@@ -1,0 +1,66 @@
+@Metadata.layer: #CORE
+@UI.headerInfo: {
+  typeName: 'Dettaglio recuperabile',
+  typeNamePlural: 'Dettagli recuperabili',
+  title: { type: #STANDARD, value: 'Vbeln' },
+  description: { value: 'Zclpr' }
+}
+annotate view /EACM/C_MFXN_DLINE with
+{
+  @EndUserText.label: 'Org. vendite'
+  @UI.lineItem: [{ position: 10, importance: #HIGH }]
+  Vkorg;
+
+  @EndUserText.label: 'Canale'
+  @UI.lineItem: [{ position: 20, importance: #HIGH }]
+  Vtweg;
+
+  @EndUserText.label: 'Classe provvigionale'
+  @UI.lineItem: [{ position: 30, importance: #HIGH }]
+  Zclpr;
+
+  @EndUserText.label: 'Documento'
+  @Search.defaultSearchElement: true
+  @UI.lineItem: [
+    { position: 1, type: #FOR_ACTION, dataAction: 'Attribute', label: 'Recupera' },
+    { position: 2, type: #FOR_ACTION, dataAction: 'Remove', label: 'Elimina' },
+    { position: 40, importance: #HIGH }
+  ]
+  Vbeln;
+
+  @EndUserText.label: 'Posizione'
+  @UI.lineItem: [{ position: 50, importance: #MEDIUM }]
+  Posnr;
+
+  @EndUserText.label: 'Agente'
+  @UI.lineItem: [{ position: 60, importance: #HIGH }]
+  Zcdaz;
+
+  @EndUserText.label: 'Societa'
+  @UI.lineItem: [{ position: 70, importance: #MEDIUM }]
+  Bukrs;
+
+  @EndUserText.label: 'Competenza fino a'
+  @UI.lineItem: [{ position: 80, importance: #HIGH }]
+  RecoveryPeriod;
+
+  @EndUserText.label: 'Competenza originale'
+  @UI.lineItem: [{ position: 90, importance: #HIGH }]
+  Zamco;
+
+  @EndUserText.label: 'Valuta'
+  @UI.lineItem: [{ position: 100, importance: #HIGH }]
+  Waerk;
+
+  @EndUserText.label: 'Totale provvigione'
+  @UI.lineItem: [{ position: 110, importance: #HIGH }]
+  Ziprv;
+
+  @EndUserText.label: 'Importo recuperato'
+  @UI.lineItem: [{ position: 120, importance: #HIGH }]
+  Zirec;
+
+  @EndUserText.label: 'Aperto'
+  @UI.lineItem: [{ position: 130, importance: #MEDIUM }]
+  HasOpenAmount;
+}

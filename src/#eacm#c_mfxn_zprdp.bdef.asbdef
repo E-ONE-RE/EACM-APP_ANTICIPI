@@ -3,7 +3,11 @@ strict ( 2 );
 
 define behavior for /EACM/C_MFXN_ZPRDP alias RecoveryLine
 {
+
+  use update;
+
   use action Recover;
   use action Attribute;
+    use action Remove;
   use action SaveToSap;
 }

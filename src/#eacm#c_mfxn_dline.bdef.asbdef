@@ -1,0 +1,8 @@
+projection;
+strict ( 2 );
+
+define behavior for /EACM/C_MFXN_DLINE alias RecoveryDetail
+{
+  use action Attribute;
+  use action Remove;
+}

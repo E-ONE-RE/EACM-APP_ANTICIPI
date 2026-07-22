@@ -6,7 +6,9 @@
 "/EACM/I_MFXN_DSUM"
 ],
 "ASSOCIATED":
-[],
+[
+"/EACM/C_MFXN_DLINE"
+],
 "BASE":
 [],
 "ANNO_REF":

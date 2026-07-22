@@ -5,7 +5,20 @@ define behavior for /EACM/I_MFXN_ZPRDP alias RecoveryLine
 lock master
 authorization master ( instance )
 {
+
+  update;
+
   action Recover parameter /EACM/A_MFXN_ZPRDP result [1] $self;
   action Attribute parameter /EACM/A_MFXN_ZPRDP result [1] $self;
+    action Remove parameter /EACM/A_MFXN_ZPRDP result [1] $self;
   action SaveToSap parameter /EACM/A_MFXN_ZPRDP result [1] $self;
+
+
+side effects {
+  action Recover affects $self;
+  action Attribute affects $self;
+  action Remove affects $self;
+  action SaveToSap affects $self;
+}
+
 }

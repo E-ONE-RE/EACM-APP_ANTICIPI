@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Recupero anticipi"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.mfxn"
+  },
+  "navigation": {
+    "targetMappingId": "/EACM/MFXN_UI5R_TM",
+    "semanticObject": "ZEACM_MFXN",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "/EACM/MFXN_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Recupero anticipi"
+      }
+    }
+  ]
+}

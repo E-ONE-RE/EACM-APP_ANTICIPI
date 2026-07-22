@@ -127,6 +127,7 @@ draft table /eacm/mfxn_pos_d
 lock dependent by _Recovery
 authorization dependent by _Recovery
 {
+  internal update;
   delete;
 
   field ( readonly ) Uuid;

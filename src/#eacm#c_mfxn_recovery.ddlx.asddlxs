@@ -11,8 +11,7 @@ annotate view /EACM/C_MFXN_RECOVERY with
     { id: 'Header', purpose: #STANDARD, type: #COLLECTION, label: 'Header', position: 10 },
     { id: 'HeaderData', parentId: 'Header', purpose: #STANDARD, type: #FIELDGROUP_REFERENCE, targetQualifier: 'HeaderData', label: 'Dati recupero', position: 10 },
     { id: 'Totals', parentId: 'Header', purpose: #STANDARD, type: #FIELDGROUP_REFERENCE, targetQualifier: 'Totals', label: 'Totali', position: 20 },
-    { id: 'Summaries', purpose: #STANDARD, type: #LINEITEM_REFERENCE, label: 'Riepilogo recuperi', position: 30, targetElement: '_Summaries' },
-    { id: 'Advances', purpose: #STANDARD, type: #LINEITEM_REFERENCE, label: 'Anticipi recuperabili', position: 40, targetElement: '_Advances' }
+    { id: 'Advances', purpose: #STANDARD, type: #LINEITEM_REFERENCE, label: 'Anticipi recuperabili', position: 30, targetElement: '_Summaries' }
   ]
 
   @EndUserText.label: 'Societa'

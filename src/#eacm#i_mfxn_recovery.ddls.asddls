@@ -27,7 +27,11 @@ define root view entity /EACM/I_MFXN_RECOVERY
       sum( z.Ziman ) as TotalAdvance,
 
       @Semantics.amount.currencyCode: 'Waerk'
-      sum( z.Zirec ) as TotalRecovered,
+//      sum( z.Zirec ) as TotalRecovered,
+sum( case
+       when z.Zcaan = 'X' then z.Zirec
+       else cast( 0 as abap.curr(15,2) )
+     end ) as TotalRecovered,
 
       @Semantics.amount.currencyCode: 'Waerk'
       sum( z.Ziprv ) as TotalCommission,
