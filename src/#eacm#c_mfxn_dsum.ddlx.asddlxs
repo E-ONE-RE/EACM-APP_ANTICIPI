@@ -1,47 +1,3 @@
-//@Metadata.layer: #CORE
-//annotate view /EACM/C_MFXN_DSUM with
-//{
-//  @EndUserText.label: 'Societa'
-//  @UI.lineItem: [{ position: 10, importance: #MEDIUM }]
-//  Bukrs;
-//
-//  @EndUserText.label: 'Agente'
-//  @UI.lineItem: [{ position: 20, importance: #MEDIUM }]
-//  Zcdaz;
-//
-//  @EndUserText.label: 'Competenza fino a'
-//  @UI.lineItem: [{ position: 30, importance: #MEDIUM }]
-//  Zamco;
-//
-//  @EndUserText.label: 'Org. vendite'
-//  @UI.lineItem: [{ position: 40, importance: #HIGH }]
-//  Vkorg;
-//
-//  @EndUserText.label: 'Canale'
-//  @UI.lineItem: [{ position: 50, importance: #HIGH }]
-//  Vtweg;
-//
-//  @EndUserText.label: 'Classe provvigionale'
-//  @UI.lineItem: [{ position: 60, importance: #HIGH }]
-//  Zclpr;
-//
-//  @EndUserText.label: 'Righe'
-//  @UI.lineItem: [{ position: 70, importance: #MEDIUM }]
-//  LineCount;
-//
-//  @EndUserText.label: 'Totale anticipato'
-//  @UI.lineItem: [{ position: 80, importance: #HIGH }]
-//  TotalAdvance;
-//
-//  @EndUserText.label: 'Totale recuperato'
-//  @UI.lineItem: [{ position: 90, importance: #HIGH }]
-//  TotalRecovered;
-//
-//  @EndUserText.label: 'Totale provvigione'
-//  @UI.lineItem: [{ position: 100, importance: #MEDIUM }]
-//  TotalCommission;
-//}
-
 @Metadata.layer: #CORE
 @UI.headerInfo: {
   typeName: 'Classe recuperabile',
@@ -56,42 +12,49 @@ annotate view /EACM/C_MFXN_DSUM with
   ]
 
   @EndUserText.label: 'Societa'
-  @UI.lineItem: [{ position: 10, importance: #MEDIUM }]
+  @UI.hidden: true
   Bukrs;
 
   @EndUserText.label: 'Agente'
-  @UI.lineItem: [{ position: 20, importance: #MEDIUM }]
+  @UI.hidden: true
   Zcdaz;
 
   @EndUserText.label: 'Competenza fino a'
-  @UI.lineItem: [{ position: 30, importance: #MEDIUM }]
+  @UI.hidden: true
   Zamco;
 
-  @EndUserText.label: 'Org. vendite'
+  @EndUserText.label: 'Divisa'
   @UI.lineItem: [{ position: 40, importance: #HIGH }]
+  Waerk;
+
+  @EndUserText.label: 'Org. vendite'
+  @UI.hidden: true
   Vkorg;
 
   @EndUserText.label: 'Canale'
-  @UI.lineItem: [{ position: 50, importance: #HIGH }]
+  @UI.hidden: true
   Vtweg;
 
-  @EndUserText.label: 'Classe provvigionale'
-  @UI.lineItem: [{ position: 60, importance: #HIGH }]
+  @EndUserText.label: 'Cod.provv.'
+  @UI.lineItem: [
+    { position: 1, type: #FOR_ACTION, dataAction: 'Refresh', label: 'Aggiorna' },
+    { position: 10, importance: #HIGH }
+  ]
   Zclpr;
 
   @EndUserText.label: 'Righe'
-  @UI.lineItem: [{ position: 70, importance: #MEDIUM }]
+  @UI.hidden: true
   LineCount;
 
   @EndUserText.label: 'Totale anticipato'
-  @UI.lineItem: [{ position: 80, importance: #HIGH }]
+  @UI.hidden: true
   TotalAdvance;
 
-  @EndUserText.label: 'Importo recuperato'
-  @UI.lineItem: [{ position: 90, importance: #HIGH }]
+  @EndUserText.label: 'Recupero anticipi'
+  @UI.lineItem: [{ position: 30, importance: #HIGH }]
   TotalRecovered;
 
-  @EndUserText.label: 'Totale provvigione'
-  @UI.lineItem: [{ position: 100, importance: #MEDIUM }]
+  @EndUserText.label: 'Provvigioni'
+  @UI.lineItem: [{ position: 20, importance: #HIGH }]
   TotalCommission;
 }

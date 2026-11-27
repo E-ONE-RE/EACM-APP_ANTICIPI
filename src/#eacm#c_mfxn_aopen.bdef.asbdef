@@ -1,0 +1,9 @@
+projection;
+strict ( 2 );
+use side effects;
+
+define behavior for /EACM/C_MFXN_AOPEN alias OpenAdvance
+{
+  use action Recover;
+  use action Remove;
+}

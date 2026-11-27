@@ -3,7 +3,6 @@
 {
 "FROM":
 [
-"/EACM/I_MFXN_RSUM",
 "/EACM/I_MFXN_ZPRDP"
 ],
 "ASSOCIATED":

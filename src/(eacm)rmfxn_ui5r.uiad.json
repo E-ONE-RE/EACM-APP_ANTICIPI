@@ -8,7 +8,7 @@
   "generalInformation": {
     "appType": "ui5",
     "catalogId": "SAP_TC_UI5_REPO_UIAD",
-    "targetMappingTitle": "Gestione recupero anticipi"
+    "targetMappingTitle": "Commercial earnest to be recupered"
   },
   "ui5AppDetails": {
     "appId": "eacm.rmfxn"
@@ -27,7 +27,7 @@
       "tileType": "static",
       "isDefault": true,
       "standard": {
-        "title": "Gestione recupero anticipi"
+        "title": "Commercial earnest to be recupered"
       }
     }
   ]

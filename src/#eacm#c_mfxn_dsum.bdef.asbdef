@@ -1,0 +1,9 @@
+unmanaged implementation in class /EACM/BP_C_MFXN_DSUM unique;
+strict ( 2 );
+
+define behavior for /EACM/C_MFXN_DSUM alias Summary
+lock master
+authorization master ( instance )
+{
+  action Refresh result [1] $self;
+}

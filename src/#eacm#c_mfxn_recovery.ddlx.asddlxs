@@ -8,63 +8,52 @@
 annotate view /EACM/C_MFXN_RECOVERY with
 {
   @UI.facet: [
-    { id: 'Header', purpose: #STANDARD, type: #COLLECTION, label: 'Header', position: 10 },
-    { id: 'HeaderData', parentId: 'Header', purpose: #STANDARD, type: #FIELDGROUP_REFERENCE, targetQualifier: 'HeaderData', label: 'Dati recupero', position: 10 },
-    { id: 'Totals', parentId: 'Header', purpose: #STANDARD, type: #FIELDGROUP_REFERENCE, targetQualifier: 'Totals', label: 'Totali', position: 20 },
-    { id: 'Advances', purpose: #STANDARD, type: #LINEITEM_REFERENCE, label: 'Anticipi recuperabili', position: 30, targetElement: '_Summaries' }
+    { id: 'Advances', purpose: #STANDARD, type: #LINEITEM_REFERENCE, label: 'Anticipi', position: 10, targetElement: '_Advances' },
+    { id: 'Summaries', purpose: #STANDARD, type: #LINEITEM_REFERENCE, label: 'Classi recuperabili', position: 20, targetElement: '_Summaries' }
   ]
 
   @EndUserText.label: 'Societa'
   @Consumption.valueHelpDefinition: [{ entity: { name: '/EACM/C_T001', element: 'Bukrs' }, useForValidation: true }]
   @UI.selectionField: [{ position: 10 }]
   @UI.lineItem: [{ position: 10, importance: #HIGH }]
-  @UI.fieldGroup: [{ qualifier: 'HeaderData', position: 10 }]
   Bukrs;
 
   @EndUserText.label: 'Agente'
   @Consumption.valueHelpDefinition: [{ entity: { name: '/EACM/ZAGE', element: 'Zcdaz' }, useForValidation: true }]
   @UI.selectionField: [{ position: 20 }]
   @UI.lineItem: [{ position: 20, importance: #HIGH }]
-  @UI.fieldGroup: [{ qualifier: 'HeaderData', position: 20 }]
   Zcdaz;
 
   @EndUserText.label: 'Competenza fino a'
   @UI.selectionField: [{ position: 30 }]
   @UI.lineItem: [{ position: 30, importance: #HIGH }]
-  @UI.fieldGroup: [{ qualifier: 'HeaderData', position: 30 }]
   Zamco;
 
   @EndUserText.label: 'Valuta'
   @UI.lineItem: [{ position: 40, importance: #HIGH }]
-  @UI.fieldGroup: [{ qualifier: 'HeaderData', position: 40 }]
   Waerk;
 
   @EndUserText.label: 'Righe'
-  @UI.lineItem: [{ position: 50, importance: #MEDIUM }]
-  @UI.fieldGroup: [{ qualifier: 'Totals', position: 10 }]
+  @UI.hidden: true
   AdvanceCount;
 
   @EndUserText.label: 'Prima fattura'
-  @UI.fieldGroup: [{ qualifier: 'HeaderData', position: 50 }]
+  @UI.hidden: true
   FirstBillingDate;
 
   @EndUserText.label: 'Ultima fattura'
-  @UI.lineItem: [{ position: 60, importance: #MEDIUM }]
-  @UI.fieldGroup: [{ qualifier: 'HeaderData', position: 60 }]
+  @UI.hidden: true
   LastBillingDate;
 
   @EndUserText.label: 'Totale anticipato'
-  @UI.lineItem: [{ position: 70, importance: #HIGH }]
-  @UI.fieldGroup: [{ qualifier: 'Totals', position: 20 }]
+  @UI.hidden: true
   TotalAdvance;
 
   @EndUserText.label: 'Totale recuperato'
-  @UI.lineItem: [{ position: 80, importance: #HIGH }]
-  @UI.fieldGroup: [{ qualifier: 'Totals', position: 30 }]
+  @UI.hidden: true
   TotalRecovered;
 
   @EndUserText.label: 'Totale provvigione'
-  @UI.lineItem: [{ position: 90, importance: #MEDIUM }]
-  @UI.fieldGroup: [{ qualifier: 'Totals', position: 40 }]
+  @UI.hidden: true
   TotalCommission;
 }

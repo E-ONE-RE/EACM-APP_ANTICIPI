@@ -1,0 +1,65 @@
+@Metadata.layer: #CORE
+@UI.headerInfo: {
+  typeName: 'Anticipo',
+  typeNamePlural: 'Anticipi',
+  title: { type: #STANDARD, value: 'Vbeln' },
+  description: { value: 'Zamco' }
+}
+annotate view /EACM/C_MFXN_AOPEN with
+{
+  @EndUserText.label: 'Societa'
+  @UI.lineItem: [{ position: 10, importance: #MEDIUM }]
+  Bukrs;
+
+  @EndUserText.label: 'Agente'
+  @UI.lineItem: [{ position: 20, importance: #HIGH }]
+  Zcdaz;
+
+  @EndUserText.label: 'Competenza fino a'
+  @UI.lineItem: [{ position: 30, importance: #MEDIUM }]
+  RecoveryPeriod;
+
+  @EndUserText.label: 'Org. vendite'
+  @UI.lineItem: [{ position: 40, importance: #HIGH }]
+  Vkorg;
+
+  @EndUserText.label: 'Canale'
+  @UI.lineItem: [{ position: 50, importance: #HIGH }]
+  Vtweg;
+
+  @EndUserText.label: 'Classe anticipo'
+  @UI.lineItem: [{ position: 60, importance: #HIGH }]
+  Zclpr;
+
+  @EndUserText.label: 'Documento anticipo'
+  @UI.lineItem: [
+    { position: 1, type: #FOR_ACTION, dataAction: 'Recover', label: 'Recupera', invocationGrouping: #CHANGE_SET },
+    { position: 2, type: #FOR_ACTION, dataAction: 'Remove', label: 'Rimuovi', invocationGrouping: #CHANGE_SET },
+    { position: 70, importance: #HIGH }
+  ]
+  Vbeln;
+
+  @EndUserText.label: 'Posizione'
+  @UI.lineItem: [{ position: 80, importance: #MEDIUM }]
+  Posnr;
+
+  @EndUserText.label: 'Competenza anticipo'
+  @UI.lineItem: [{ position: 90, importance: #HIGH }]
+  Zamco;
+
+  @EndUserText.label: 'Data fattura'
+  @UI.lineItem: [{ position: 100, importance: #MEDIUM }]
+  Fkdat;
+
+  @EndUserText.label: 'Valuta'
+  @UI.lineItem: [{ position: 110, importance: #HIGH }]
+  Waerk;
+
+  @EndUserText.label: 'Importo anticipo'
+  @UI.lineItem: [{ position: 120, importance: #HIGH }]
+  Ziman;
+
+  @EndUserText.label: 'Importo recuperato'
+  @UI.lineItem: [{ position: 130, importance: #HIGH }]
+  Zirec;
+}

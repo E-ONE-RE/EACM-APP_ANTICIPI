@@ -92,15 +92,31 @@ authorization dependent by _Recovery
                      Fkdat, Zamco, Zamcos, SourceWaerk, Mwskz,
                      SourceZiman, SourceZirec, Ziman, ZimanLc;
 
-  action Attribute parameter /EACM/A_MFXN_ASSIGN result [1] $self;
-  action Deattribute parameter /EACM/A_MFXN_ASSIGN result [1] $self;
+//  action Attribute parameter /EACM/A_MFXN_ASSIGN result [1] $self;
+//  action Deattribute parameter /EACM/A_MFXN_ASSIGN result [1] $self;
+//  association _Recovery { with draft; }
+  action ( authorization : update )
+    Attribute
+    parameter /EACM/A_MFXN_ASSIGN
+    result [1] $self;
+
+  action ( authorization : update )
+    Deattribute
+    parameter /EACM/A_MFXN_ASSIGN
+    result [1] $self;
 
   association _Recovery { with draft; }
 
-  side effects {
-    action Attribute affects field ( Rec, Zirec, MaxRec );
 
-    action Deattribute affects field ( Rec, Zirec, MaxRec );
+  side effects {
+//    action Attribute affects field ( Rec, Zirec, MaxRec );
+
+//    action Deattribute affects field ( Rec, Zirec, MaxRec );
+    action Attribute
+      affects field ( Rec, Zirec, MaxRec );
+
+    action Deattribute
+      affects field ( Rec, Zirec, MaxRec );
   }
 }
 

@@ -1,7 +1,9 @@
 @EndUserText.label: 'MFXN recupero anticipi'
 define service /EACM/UI_MFXN {
   expose /EACM/C_MFXN_RECOVERY as Recoveries;
+  expose /EACM/C_MFXN_AOPEN    as OpenAdvances;
   expose /EACM/C_MFXN_ZPRDP    as ZprdpWorklist;
   expose /EACM/C_MFXN_DSUM     as DirectSummaries;
   expose /EACM/C_MFXN_DLINE    as SummaryDetails;
+  expose /EACM/H_MFXN_RCLPR    as RecoverableClassesVH;
 }

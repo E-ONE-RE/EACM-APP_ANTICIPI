@@ -21,11 +21,7 @@ annotate view /EACM/C_MFXN_DLINE with
 
   @EndUserText.label: 'Documento'
   @Search.defaultSearchElement: true
-  @UI.lineItem: [
-    { position: 1, type: #FOR_ACTION, dataAction: 'Attribute', label: 'Recupera' },
-    { position: 2, type: #FOR_ACTION, dataAction: 'Remove', label: 'Elimina' },
-    { position: 40, importance: #HIGH }
-  ]
+  @UI.lineItem: [{ position: 40, importance: #HIGH }]
   Vbeln;
 
   @EndUserText.label: 'Posizione'
@@ -60,7 +56,6 @@ annotate view /EACM/C_MFXN_DLINE with
   @UI.lineItem: [{ position: 120, importance: #HIGH }]
   Zirec;
 
-  @EndUserText.label: 'Aperto'
-  @UI.lineItem: [{ position: 130, importance: #MEDIUM }]
+  @UI.hidden: true
   HasOpenAmount;
 }
